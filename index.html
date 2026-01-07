@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To Do List</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Patrick+Hand&display=swap" rel="stylesheet">
+</head>
+<body>
+    
+    <div class="container">
+        
+        <div class="to">
+            <div class="in">
+                <input type="text" id="taskInput" placeholder="Please enter task">
+                <button onclick="addTask()">Add</button>
+            </div>
+
+            <ul id="task"></ul>
+        </div>
+    </div>
+
+
+
+<script>
+    function addTask(){
+        const input = document.getElementById("taskInput");
+        const list = document.getElementById("task");
+        if (input.value.trim() === "")
+        {
+            alert("Please enter a task"); 
+            return;
+        }
+        const li=document.createElement("li");
+        li.textContent=input.value;
+        const dt=document.createElement("button");
+        dt.textContent="delete";
+        dt.className="dbtn";
+        dt.onclick=function(){
+            li.remove();
+        };
+        li.appendChild(dt);
+        list.appendChild(li);
+        input.value="";
+    }
+</script>
+</body>
+</html>

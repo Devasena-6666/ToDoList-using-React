@@ -1,0 +1,103 @@
+body{
+    background-image: url("to do list im.jpg"); /* ⚠ space irundha quotes ok */
+    background-size: 100% auto;
+    background-position: top center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+
+    display: flex;
+    justify-content: flex-start;   /* 🔥 LEFT SIDE */
+    align-items: flex-start;       /* 🔥 TOP SIDE */
+
+    min-height: 100vh;
+    font-family: 'Patrick Hand', cursive;
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    width: 100%;
+}
+
+
+.container{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    margin-left: 12%;      /* 🔥 LEFT SIDE */
+    margin-top: 18%;      /* 🔥 IMAGE TEXT KEELA */
+
+    background-color: white;
+    width: 30%;
+    padding: 12px;
+    border-radius: 12px;
+}
+
+
+h1{
+    margin-bottom: 10px;
+}
+
+.to{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.in{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+}
+.in input{
+    flex:1;
+    padding: 10px 15px;
+    border-radius: 20px;
+    margin-right: 10px;
+    border-color: rgb(124, 17, 81);
+    border: 2px solid #aaa;
+}
+.in button{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-left: 10px;
+    cursor: pointer;
+    background-color: #d2b48c;
+    border: none;
+    border-radius: 40px;
+    padding: 8px 15px;
+    cursor: pointer;
+
+}
+.in button:hover{
+    display: flex;
+    align-items: center;
+}
+.dbtn{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-left: 15px;
+    cursor: pointer;
+    background-color: #f4a261;
+    border: none;
+    padding: 6px 12px;
+    border-radius: 12px;
+
+}
+.dbtn:hover{
+    background-color: rgb(220, 140, 120);
+}
+#task li{
+    display: flex;                 /* 🔥 KEY FIX */
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 12px;
+    background-color: #fffbea;
+    padding: 10px 15px;
+    margin-bottom: 10px;
+    border-radius: 10px;
+    box-shadow: 2px 2px 8px rgba(0,0,0,0.1);
+    
+}
